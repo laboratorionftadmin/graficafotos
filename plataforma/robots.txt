@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+Allow: /plataforma/
+Allow: /plataforma/*
+
+# Google AdSense Crawler Oficial
+User-agent: Mediapartners-Google
+Allow: /
+Allow: /plataforma/
+Allow: /plataforma/*
+
+# Googlebot Principal
+User-agent: Googlebot
+Allow: /
+Allow: /plataforma/
+Allow: /plataforma/*
+
+Sitemap: https://www.graficasmart.com/sitemap.xml
+Sitemap: https://www.graficasmart.com/sitemap-categorias.xml
