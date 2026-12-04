@@ -1,8 +1,36 @@
 # Netlify Redirects & SPA Rewrites for Gráfica Smart & Plataforma Smart
 
-# 1. SPA rewrite: serve the React application for any /plataforma sub-routes (curriculo, morphix, clt, etc.)
-/plataforma/*    /plataforma/index.html    200
+# 1. Rotas pré-renderizadas da Plataforma com status 200 direto (sem 301)
+/plataforma/studio          /plataforma/studio.html          200
+/plataforma/studio/         /plataforma/studio.html          200
+/plataforma/morphix         /plataforma/morphix.html         200
+/plataforma/morphix/        /plataforma/morphix.html         200
+/plataforma/compressor      /plataforma/compressor.html      200
+/plataforma/compressor/     /plataforma/compressor.html      200
+/plataforma/remover-fundo   /plataforma/remover-fundo.html   200
+/plataforma/remover-fundo/  /plataforma/remover-fundo.html   200
+/plataforma/qrcode          /plataforma/qrcode.html          200
+/plataforma/qrcode/         /plataforma/qrcode.html          200
+/plataforma/speedtest       /plataforma/speedtest.html       200
+/plataforma/speedtest/      /plataforma/speedtest.html       200
+/plataforma/clt             /plataforma/clt.html             200
+/plataforma/clt/            /plataforma/clt.html             200
+/plataforma/curriculo       /plataforma/curriculo.html       200
+/plataforma/curriculo/      /plataforma/curriculo.html       200
+/plataforma/pdf             /plataforma/pdf.html             200
+/plataforma/pdf/            /plataforma/pdf.html             200
+/plataforma/sobre           /plataforma/sobre.html           200
+/plataforma/sobre/          /plataforma/sobre.html           200
+/plataforma/privacidade     /plataforma/privacidade.html     200
+/plataforma/privacidade/    /plataforma/privacidade.html     200
+/plataforma/termos          /plataforma/termos.html          200
+/plataforma/termos/         /plataforma/termos.html          200
+/plataforma/contato         /plataforma/contato.html         200
+/plataforma/contato/        /plataforma/contato.html         200
 
-# 2. Clean URLs for existing pages
-/site            /site.html                200
-/jogo            /jogo.html                200
+# 2. SPA fallback para sub-rotas adicionais
+/plataforma/*               /plataforma/index.html           200
+
+# 3. Clean URLs for existing pages
+/site                       /site.html                       200
+/jogo                       /jogo.html                       200

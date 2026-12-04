@@ -1,6 +1,71 @@
 # Netlify Configuration for Gráfica Smart & Plataforma Smart
 
 [[redirects]]
+  from = "/plataforma/studio"
+  to = "/plataforma/studio.html"
+  status = 200
+
+[[redirects]]
+  from = "/plataforma/morphix"
+  to = "/plataforma/morphix.html"
+  status = 200
+
+[[redirects]]
+  from = "/plataforma/compressor"
+  to = "/plataforma/compressor.html"
+  status = 200
+
+[[redirects]]
+  from = "/plataforma/remover-fundo"
+  to = "/plataforma/remover-fundo.html"
+  status = 200
+
+[[redirects]]
+  from = "/plataforma/qrcode"
+  to = "/plataforma/qrcode.html"
+  status = 200
+
+[[redirects]]
+  from = "/plataforma/speedtest"
+  to = "/plataforma/speedtest.html"
+  status = 200
+
+[[redirects]]
+  from = "/plataforma/clt"
+  to = "/plataforma/clt.html"
+  status = 200
+
+[[redirects]]
+  from = "/plataforma/curriculo"
+  to = "/plataforma/curriculo.html"
+  status = 200
+
+[[redirects]]
+  from = "/plataforma/pdf"
+  to = "/plataforma/pdf.html"
+  status = 200
+
+[[redirects]]
+  from = "/plataforma/sobre"
+  to = "/plataforma/sobre.html"
+  status = 200
+
+[[redirects]]
+  from = "/plataforma/privacidade"
+  to = "/plataforma/privacidade.html"
+  status = 200
+
+[[redirects]]
+  from = "/plataforma/termos"
+  to = "/plataforma/termos.html"
+  status = 200
+
+[[redirects]]
+  from = "/plataforma/contato"
+  to = "/plataforma/contato.html"
+  status = 200
+
+[[redirects]]
   from = "/plataforma/*"
   to = "/plataforma/index.html"
   status = 200
