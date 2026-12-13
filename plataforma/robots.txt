@@ -1,19 +1,25 @@
 User-agent: *
 Allow: /
+Allow: /ads.txt
 Allow: /plataforma/
-Allow: /plataforma/*
 
-# Google AdSense Crawler Oficial
+# Google AdSense & Display Ads Crawlers
 User-agent: Mediapartners-Google
 Allow: /
-Allow: /plataforma/
-Allow: /plataforma/*
+Allow: /ads.txt
 
-# Googlebot Principal
+User-agent: Google-Display-Ads-Bot
+Allow: /
+Allow: /ads.txt
+
+User-agent: AdsBot-Google
+Allow: /
+Allow: /ads.txt
+
 User-agent: Googlebot
 Allow: /
-Allow: /plataforma/
-Allow: /plataforma/*
+Allow: /ads.txt
 
-Sitemap: https://www.graficasmart.com/sitemap.xml
-Sitemap: https://www.graficasmart.com/sitemap-categorias.xml
+Sitemap: https://graficasmart.com/sitemap.xml
+Sitemap: https://graficasmart.com/sitemap-categorias.xml
+Sitemap: https://graficasmart.com/plataforma/sitemap.xml
