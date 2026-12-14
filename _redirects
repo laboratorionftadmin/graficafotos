@@ -31,6 +31,14 @@
 # 2. SPA fallback para sub-rotas adicionais
 /plataforma/*               /plataforma/index.html           200
 
-# 3. Clean URLs for existing pages
-/site                       /site.html                       200
-/jogo                       /jogo.html                       200
+# 3. Clean URLs for existing pages & Articles Library
+/site                                           /site.html                                          200
+/jogo                                           /jogo.html                                          200
+/artigos                                        /artigos/index.html                                 200
+/artigos/                                       /artigos/index.html                                 200
+/artigos/fechamento-arquivo-impressao-cmyk      /artigos/fechamento-arquivo-impressao-cmyk.html     200
+/artigos/vetorizacao-svg-diferenca-png-jpg      /artigos/vetorizacao-svg-diferenca-png-jpg.html     200
+/artigos/rescisao-clt-como-calcular-passo-a-passo /artigos/rescisao-clt-como-calcular-passo-a-passo.html 200
+/artigos/qr-code-pix-emv-banco-central-impressao /artigos/qr-code-pix-emv-banco-central-impressao.html 200
+/artigos/otimizacao-imagens-webp-core-web-vitals /artigos/otimizacao-imagens-webp-core-web-vitals.html 200
+/artigos/curriculo-a4-aprovado-sistemas-ats     /artigos/curriculo-a4-aprovado-sistemas-ats.html     200

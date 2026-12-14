@@ -80,6 +80,41 @@
   to = "/jogo.html"
   status = 200
 
+[[redirects]]
+  from = "/artigos"
+  to = "/artigos/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/artigos/fechamento-arquivo-impressao-cmyk"
+  to = "/artigos/fechamento-arquivo-impressao-cmyk.html"
+  status = 200
+
+[[redirects]]
+  from = "/artigos/vetorizacao-svg-diferenca-png-jpg"
+  to = "/artigos/vetorizacao-svg-diferenca-png-jpg.html"
+  status = 200
+
+[[redirects]]
+  from = "/artigos/rescisao-clt-como-calcular-passo-a-passo"
+  to = "/artigos/rescisao-clt-como-calcular-passo-a-passo.html"
+  status = 200
+
+[[redirects]]
+  from = "/artigos/qr-code-pix-emv-banco-central-impressao"
+  to = "/artigos/qr-code-pix-emv-banco-central-impressao.html"
+  status = 200
+
+[[redirects]]
+  from = "/artigos/otimizacao-imagens-webp-core-web-vitals"
+  to = "/artigos/otimizacao-imagens-webp-core-web-vitals.html"
+  status = 200
+
+[[redirects]]
+  from = "/artigos/curriculo-a4-aprovado-sistemas-ats"
+  to = "/artigos/curriculo-a4-aprovado-sistemas-ats.html"
+  status = 200
+
 [[headers]]
   for = "/ads.txt"
   [headers.values]

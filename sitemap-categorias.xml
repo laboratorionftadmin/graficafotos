@@ -94,6 +94,48 @@
     <loc>https://graficasmart.com/plataforma/contato</loc>
     <priority>0.85</priority>
     <changefreq>monthly</changefreq>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://graficasmart.com/artigos/</loc>
+    <priority>0.95</priority>
+    <changefreq>weekly</changefreq>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://graficasmart.com/artigos/fechamento-arquivo-impressao-cmyk</loc>
+    <priority>0.90</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://graficasmart.com/artigos/vetorizacao-svg-diferenca-png-jpg</loc>
+    <priority>0.90</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://graficasmart.com/artigos/rescisao-clt-como-calcular-passo-a-passo</loc>
+    <priority>0.90</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://graficasmart.com/artigos/qr-code-pix-emv-banco-central-impressao</loc>
+    <priority>0.90</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://graficasmart.com/artigos/otimizacao-imagens-webp-core-web-vitals</loc>
+    <priority>0.90</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://graficasmart.com/artigos/curriculo-a4-aprovado-sistemas-ats</loc>
+    <priority>0.90</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-14</lastmod>
   </url>
 </urlset>

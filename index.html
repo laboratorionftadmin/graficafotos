@@ -1249,6 +1249,92 @@
             transform: translateY(0);
         }
 
+        /* Editorial Library & Technical Reference Table */
+        .articles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 14px;
+            margin-top: 18px;
+        }
+
+        .article-link-card {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 18px;
+            border-radius: 18px;
+            background: rgba(15, 23, 42, 0.85);
+            border: 1px solid rgba(51, 65, 85, 0.65);
+            text-decoration: none;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .article-link-card:hover {
+            transform: translateY(-2px);
+            border-color: var(--cyan);
+        }
+
+        .article-tag {
+            font-size: 0.68rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--cyan);
+        }
+
+        .article-link-card h3 {
+            margin: 6px 0;
+            font-size: 0.96rem;
+            line-height: 1.35;
+            color: #ffffff;
+        }
+
+        .article-link-card p {
+            margin: 0;
+            font-size: 0.82rem;
+            color: var(--text-soft);
+        }
+
+        .tech-table-wrap {
+            margin-top: 22px;
+            border: 1px solid var(--border-subtle);
+            border-radius: 16px;
+            overflow-x: auto;
+            background: rgba(7, 11, 19, 0.72);
+        }
+
+        .tech-table {
+            width: 100%;
+            min-width: 580px;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 0.83rem;
+        }
+
+        .tech-table caption {
+            padding: 12px 16px;
+            font-weight: 700;
+            color: #ffffff;
+            text-align: left;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .tech-table th {
+            padding: 10px 14px;
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: #67e8f9;
+            background: rgba(15, 23, 42, 0.9);
+        }
+
+        .tech-table td {
+            padding: 11px 14px;
+            border-top: 1px solid rgba(51, 65, 85, 0.45);
+            color: var(--text-soft);
+        }
+
         /* Responsive Breakpoints */
         @media (min-width: 480px) {
             .hide-xs {
@@ -1347,6 +1433,7 @@
                     <a href="#servicos">Serviços Gráficos</a>
                     <a href="#orcamento">Orçamento</a>
                     <a href="#ferramentas">Ferramentas Grátis</a>
+                    <a href="/artigos/">Artigos &amp; Guias</a>
                     <a href="#checklist">Fechamento</a>
                     <a href="#faq">Dúvidas</a>
                 </nav>
@@ -1367,6 +1454,7 @@
                 <a href="#servicos">Serviços Gráficos</a>
                 <a href="#orcamento">Simulador de Orçamento</a>
                 <a href="#ferramentas">9 Ferramentas Gratuitas (Vectora)</a>
+                <a href="/artigos/">Artigos &amp; Manuais Técnicos</a>
                 <a href="#checklist">Checklist de Arquivo</a>
                 <a href="site.html">Portfólio &amp; Galeria Visual</a>
                 <a href="/plataforma/contato">Contato &amp; Localização</a>
@@ -1825,7 +1913,127 @@
                 </div>
             </section>
 
-            <!-- 4. Always-Visible FAQ -->
+            <!-- 4. Technical Reference Library & Articles -->
+            <section class="section" id="artigos">
+                <div class="section-panel">
+                    <div class="section-header">
+                        <span class="section-tag">Biblioteca Gráfica &amp; Digital • Conteúdo Original</span>
+                        <h2 class="section-title">Central de Artigos, Manuais Técnicos e Padrões de Impressão</h2>
+                        <p class="section-lead">
+                            Consulte nossos guias gratuitos com parâmetros industriais reais de fechamento de arte CMYK, vetorização em curvas Bézier, otimização WebP para Google SEO, pagamentos Pix EMV, cálculos trabalhistas CLT e currículos compatíveis com sistemas de RH.
+                        </p>
+                    </div>
+
+                    <div class="tech-table-wrap">
+                        <table class="tech-table">
+                            <caption>Tabela Rápida de Especificações Gráficas (Pré-Impressão Gráfica Smart)</caption>
+                            <thead>
+                                <tr>
+                                    <th>Produto / Material</th>
+                                    <th>Resolução Mínima</th>
+                                    <th>Sangria (Bleed)</th>
+                                    <th>Perfil de Cor</th>
+                                    <th>Acabamento Padrão</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Cartões de Visita (Couchê 300g)</strong></td>
+                                    <td>300 DPI (1:1)</td>
+                                    <td>3 mm por lado</td>
+                                    <td>CMYK + Preto 100% K</td>
+                                    <td>Laminação fosca, brilho ou verniz localizado UV</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Banners &amp; Lonas Frontlight 440g</strong></td>
+                                    <td>100 a 150 DPI reais</td>
+                                    <td>2 cm dobrável</td>
+                                    <td>CMYK Solvente / UV</td>
+                                    <td>Solda reforçada, bastão, ponteiras ou ilhós metálicos</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Adesivos Vinil &amp; Envelopamento</strong></td>
+                                    <td>150 a 300 DPI + Vetor</td>
+                                    <td>2 mm + CutContour</td>
+                                    <td>CMYK + Faca SVG/CDR</td>
+                                    <td>Recorte eletrônico contorno ou meio-corte cartela</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Placas em PVC, Acrílico &amp; ACM</strong></td>
+                                    <td>150 DPI na medida</td>
+                                    <td>1,5 cm de folga</td>
+                                    <td>CMYK Alta Densidade</td>
+                                    <td>Aplicação em chapa 2mm/3mm com metalon ou fita VHB</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="articles-grid">
+                        <a href="/artigos/fechamento-arquivo-impressao-cmyk" class="article-link-card">
+                            <div>
+                                <span class="article-tag">Pré-Impressão • 8 min</span>
+                                <h3>Guia Completo de Fechamento CMYK, 300 DPI, Sangria e Curvas</h3>
+                                <p>Entenda a diferença física entre RGB de tela e CMYK de tinta e evite textos borrados ou bordas brancas no corte.</p>
+                            </div>
+                            <span class="tool-go">Ler artigo completo →</span>
+                        </a>
+
+                        <a href="/artigos/vetorizacao-svg-diferenca-png-jpg" class="article-link-card">
+                            <div>
+                                <span class="article-tag">Design Vetorial • 7 min</span>
+                                <h3>Vetor SVG vs PNG/JPG: Quando Vetorizar Logotipos</h3>
+                                <p>Descubra por que plotters de recorte, corte a laser e fachadas exigem curvas matemáticas Bézier sem perda de nitidez.</p>
+                            </div>
+                            <span class="tool-go">Ler artigo completo →</span>
+                        </a>
+
+                        <a href="/artigos/rescisao-clt-como-calcular-passo-a-passo" class="article-link-card">
+                            <div>
+                                <span class="article-tag">Direito CLT • 9 min</span>
+                                <h3>Como Calcular Rescisão CLT com Exemplo Numérico Comentado</h3>
+                                <p>Saldo salarial, Lei 12.506 do aviso prévio proporcional, regra dos 15 dias, férias + 1/3, 13º e multa de 40% do FGTS.</p>
+                            </div>
+                            <span class="tool-go">Ler artigo completo →</span>
+                        </a>
+
+                        <a href="/artigos/qr-code-pix-emv-banco-central-impressao" class="article-link-card">
+                            <div>
+                                <span class="article-tag">Pix &amp; Sinalização • 6 min</span>
+                                <h3>QR Code Pix Padrão EMV Banco Central para Placas e Cardápios</h3>
+                                <p>Funcionamento do CRC16, tamanho mínimo em centímetros por distância e erros de contraste em acrílico.</p>
+                            </div>
+                            <span class="tool-go">Ler artigo completo →</span>
+                        </a>
+
+                        <a href="/artigos/otimizacao-imagens-webp-core-web-vitals" class="article-link-card">
+                            <div>
+                                <span class="article-tag">Performance SEO • 7 min</span>
+                                <h3>Otimização de Imagens WebP para Core Web Vitals (LCP)</h3>
+                                <p>Reduza fotos de catálogo em até 90%, remova coordenadas GPS ocultas em metadados EXIF e acelere sites móveis.</p>
+                            </div>
+                            <span class="tool-go">Ler artigo completo →</span>
+                        </a>
+
+                        <a href="/artigos/curriculo-a4-aprovado-sistemas-ats" class="article-link-card">
+                            <div>
+                                <span class="article-tag">Carreira &amp; RH • 7 min</span>
+                                <h3>Currículo A4 Aprovado em Sistemas ATS e Conforme LGPD</h3>
+                                <p>Como organizar realizações com verbos de ação e quais documentos pessoais proteger antes da contratação.</p>
+                            </div>
+                            <span class="tool-go">Ler artigo completo →</span>
+                        </a>
+                    </div>
+
+                    <div style="margin-top:20px;display:flex;justify-content:flex-end;">
+                        <a href="/artigos/" class="btn btn-glass" style="padding:11px 18px;font-size:0.84rem;">
+                            <span>Explorar Biblioteca Completa de Artigos (/artigos/) →</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5. Always-Visible FAQ -->
             <section class="section" id="faq">
                 <div class="section-panel">
                     <div class="section-header">
@@ -1863,6 +2071,7 @@
             <div class="container">
                 <nav class="footer-links" aria-label="Links Institucionais">
                     <a href="/plataforma/">Plataforma Vectora</a>
+                    <a href="/artigos/">Artigos &amp; Guias Técnicos</a>
                     <a href="/plataforma/sobre">Quem Somos</a>
                     <a href="/plataforma/privacidade">Política de Privacidade</a>
                     <a href="/plataforma/termos">Termos de Uso</a>
